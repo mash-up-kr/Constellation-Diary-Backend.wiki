@@ -1,4 +1,4 @@
-# 프로젝트 기능 분석
+# API Server 기능 분석
 
 ## User Story
 * @korea8378, @HyeranShin은 프로젝트에 필요한 기능이 무엇이 있을지 분석한다.
