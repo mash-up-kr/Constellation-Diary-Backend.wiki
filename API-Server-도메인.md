@@ -1,4 +1,4 @@
-# 도메인
+# API Server 도메인
 
 ## User Story
 * @korea8378, @HyeranShin은 프로젝트에 필요한 도메인이 무엇이 있을지 분석한다.
