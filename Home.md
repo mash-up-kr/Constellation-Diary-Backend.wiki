@@ -6,7 +6,7 @@ Welcome to the Constellation-Diary-Backend wiki!
 
 ### API Server
 - #### [API Server 도메인](https://github.com/mash-up-kr/Constellation-Diary-Backend/wiki/API-Server-%EB%8F%84%EB%A9%94%EC%9D%B8)
-- #### [API Server 기능 분석](https://github.com/mash-up-kr/Constellation-Diary-Backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EB%B6%84%EC%84%9D) 
+- #### [API Server 기능 분석](https://github.com/mash-up-kr/Constellation-Diary-Backend/wiki/Scheduler-%EA%B8%B0%EB%8A%A5-%EB%B6%84%EC%84%9D) 
 
 ### Scheduler
 - #### [Scheduler](https://github.com/mash-up-kr/Constellation-Diary-Scheduler)
