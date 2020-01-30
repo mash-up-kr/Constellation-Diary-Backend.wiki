@@ -12,6 +12,7 @@
 - 도메인의 요구사항에 맞게 도메인 모델(객체 모델)을 만들어 낸다.
 
 ### 도메인
+![image](https://user-images.githubusercontent.com/30069989/73495422-6e2c7800-43ae-11ea-828e-f5acf3808369.png)
 - 유저
 
 
