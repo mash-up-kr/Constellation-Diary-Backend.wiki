@@ -57,13 +57,6 @@
 - [x] 지금까지 사용자가 작성한 일기리스트를 보기
 - [x] 사용자가 선택한 일기를 보기
 
-### 푸시알람
-- 별도의 서버를 이용하여 개발
-
-### 운세 크롤링
-- [Scheduler](https://github.com/mash-up-kr/Constellation-Diary-Scheduler/wiki/_new)
-<br>
-
 
 
 
