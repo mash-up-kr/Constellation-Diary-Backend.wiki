@@ -15,5 +15,5 @@ Welcome to the Constellation-Diary-Backend wiki!
 - #### [Scheduler](https://github.com/mash-up-kr/Constellation-Diary-Scheduler)(현재는 Gradle Multi Module로 관리)
 
 ### Push
-- #### [Push 도메인]()
-- #### [Push 기능 분석]()
+- #### [Push 도메인](https://github.com/mash-up-kr/Constellation-Diary-Backend/wiki/Push-%EB%8F%84%EB%A9%94%EC%9D%B8)
+- #### [Push 기능 분석](https://github.com/mash-up-kr/Constellation-Diary-Backend/wiki/Push-%EA%B8%B0%EB%8A%A5-%EB%B6%84%EC%84%9D)
