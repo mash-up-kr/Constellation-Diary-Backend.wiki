@@ -10,7 +10,10 @@ Welcome to the Constellation-Diary-Backend wiki!
 - #### [API Spec](https://github.com/mash-up-kr/Constellation-Diary-Backend/wiki/API-SPEC)
 
 ### Scheduler
-- #### [Scheduler](https://github.com/mash-up-kr/Constellation-Diary-Scheduler)(현재는 Gradle Multi Module로 관리)
 - #### [Scheduler 도메인](https://github.com/mash-up-kr/Constellation-Diary-Backend/wiki/Scheduler-%EB%8F%84%EB%A9%94%EC%9D%B8)
 - #### [Scheduler 기능 분석](https://github.com/mash-up-kr/Constellation-Diary-Backend/wiki/Scheduler-%EA%B8%B0%EB%8A%A5-%EB%B6%84%EC%84%9D) 
+- #### [Scheduler](https://github.com/mash-up-kr/Constellation-Diary-Scheduler)(현재는 Gradle Multi Module로 관리)
 
+### Push
+- #### [Push 도메인]()
+- #### [Push 기능 분석]()
