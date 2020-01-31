@@ -28,13 +28,13 @@
 
 ### Daily Question
 - [데일리 질문 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/71)
+
+### Diary
+- [일기 리스트 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/113)
 - [일기 작성 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/114)
 - [일기 보기 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/115)
 - [일기 삭제 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/116)
 - [일기 수정 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/117)
-
-### Diary
-- [일기 리스트 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/113)
 
 ### Horoscope
 - [선택한 별자리 운세 보기 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/72)
