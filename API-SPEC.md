@@ -34,8 +34,8 @@
 - [일기 작성 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/114)
 - [일기 보기 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/115)
 - [일기 삭제 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/116)
-- [일기 다수 삭제 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/155)
 - [일기 수정 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/117)
+- [다수의 일기 삭제 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/155)
 
 
 ### Horoscope
