@@ -11,6 +11,7 @@
 - [로그아웃 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/68)
 - [회원가입 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/69)
 - [토큰 재발급 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/70)
+- [유저 정보 조회(토큰 이용) API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/181)
 
 ### User Change
 - [유저 별자리 변경 API SPEC](https://github.com/mash-up-kr/Constellation-Diary-Backend/issues/118)
