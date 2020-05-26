@@ -12,7 +12,7 @@
 - 도메인의 요구사항에 맞게 도메인 모델(객체 모델)을 만들어 낸다.
 
 ### 도메인
-![image](https://user-images.githubusercontent.com/30069989/73495364-4f2de600-43ae-11ea-914d-d16100567bec.png)
+![image](https://user-images.githubusercontent.com/30069989/82926970-ec92d280-9fba-11ea-99bb-66ba5b9e4df0.png)
 - 유저
 - 별자리 운세
 - 데일리
